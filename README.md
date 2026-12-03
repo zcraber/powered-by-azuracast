@@ -104,6 +104,9 @@ An attempt to list the awesome radio stations, around the world, powered by the 
 - [Radio Campania](https://stream.radiocampania.eu/public/radio_campania)
 - [Radio Campania Classic](https://stream.radiocampania.eu/public/radio_campania_classic)
 
+## Jamaica
+- [Reggae](https://regg.ae/)
+
 ## Japan
 - [Muse](https://hear.moe/public/muse)
 
